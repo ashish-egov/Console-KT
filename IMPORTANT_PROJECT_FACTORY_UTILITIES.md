@@ -254,12 +254,5 @@ const boundaryMapping = getBoundaryCodeAndBoundaryTypeMapping(boundaryData);
 7. **Configuration Driven**: Utilities adapt based on campaign type and configuration
 8. **Microplan Support**: Special handling for microplan campaign workflows
 
-## 📊 Performance Considerations
-
-- **Batch Size**: Default batch sizes optimized for memory usage
-- **Caching**: 30-minute TTL for frequently accessed data
-- **Compression**: Large files automatically compressed
-- **Connection Pooling**: Database connections efficiently managed
-- **Memory Management**: Large datasets streamed rather than loaded entirely
 
 These utilities provide comprehensive functionality for campaign management, data processing, Excel operations, and system integration within the Project Factory service.
